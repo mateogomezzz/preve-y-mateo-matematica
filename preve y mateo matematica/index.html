@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemática 4to Año - Estadística</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos generales */
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            background: #f0f4f8;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(90deg, #6a11cb, #2575fc);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #2575fc;
+            padding: 10px 0;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 5px 15px;
+            font-weight: 700;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffdd57;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+            padding: 25px;
+            margin-bottom: 30px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        h2 {
+            color: #2575fc;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #2575fc;
+            color: white;
+            padding: 25px 10px;
+            margin-top: 40px;
+        }
+
+        /* Diseño tipo tarjetas en grid para variables y tipos */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Matemática 4to Año - Estadística</h1>
+    </header>
+
+    <nav>
+        <a href="#estadistica">Estadística</a>
+        <a href="#poblacion">Población</a>
+        <a href="#muestra">Muestra</a>
+        <a href="#variables">Variables</a>
+        <a href="#tipos">Tipos de Matemática</a>
+    </nav>
+
+    <main>
+        <section id="estadistica" class="card">
+            <h2>¿Qué es la Estadística?</h2>
+            <p>La estadística es la rama de las matemáticas que se encarga de recolectar, organizar, analizar e interpretar datos para obtener información significativa. Es fundamental para tomar decisiones basadas en datos en diversas áreas como ciencias, economía y educación.</p>
+        </section>
+
+        <section id="poblacion" class="card">
+            <h2>Población</h2>
+            <p>En estadística, la población es el conjunto completo de elementos o individuos que cumplen ciertas características y sobre los cuales queremos obtener información. Por ejemplo, todos los estudiantes de 4to año de secundaria de una escuela.</p>
+        </section>
+
+        <section id="muestra" class="card">
+            <h2>Muestra</h2>
+            <p>Una muestra es un subconjunto representativo de la población. Se utiliza cuando es difícil o imposible estudiar toda la población. Analizando la muestra, podemos hacer inferencias sobre la población total.</p>
+        </section>
+
+        <section id="variables" class="card">
+            <h2>Variables</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Cuantitativas</h3>
+                    <p>Representan cantidades numéricas. Ejemplos: edad, peso, altura.</p>
+                </div>
+                <div class="card">
+                    <h3>Cualitativas</h3>
+                    <p>Representan cualidades o categorías. Ejemplos: color de ojos, género, estado civil.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="tipos" class="card">
+            <h2>Tipos de Matemática</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Álgebra</h3>
+                    <p>Manipulación de expresiones y resolución de ecuaciones.</p>
+                </div>
+                <div class="card">
+                    <h3>Geometría</h3>
+                    <p>Estudio de figuras, áreas, perímetros y volúmenes.</p>
+                </div>
+                <div class="card">
+                    <h3>Trigonometría</h3>
+                    <p>Relaciones entre los lados y ángulos de los triángulos.</p>
+                </div>
+                <div class="card">
+                    <h3>Estadística y Probabilidad</h3>
+                    <p>Recolección y análisis de datos, cálculo de probabilidades.</p>
+                </div>
+                <div class="card">
+                    <h3>Cálculo básico</h3>
+                    <p>Conceptos iniciales de derivadas e integrales en algunos planes de estudio.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 Matemática 4to Año - Todos los derechos reservados
+    </footer>
+</body>
+</html>
